@@ -2236,12 +2236,6 @@
   },
   "runs": [
     {
-      "at": "2026-11-29T04:37:10.066139+00:00",
-      "encontrados": 0,
-      "publicados": 0,
-      "nota": "sin candidatos que pasen los filtros"
-    },
-    {
       "at": "2026-11-29T21:58:31.629245+00:00",
       "encontrados": 0,
       "publicados": 0,
@@ -2591,6 +2585,12 @@
     },
     {
       "at": "2026-12-29T06:25:37.391152+00:00",
+      "encontrados": 0,
+      "publicados": 0,
+      "nota": "sin candidatos que pasen los filtros"
+    },
+    {
+      "at": "2026-12-29T21:39:54.809112+00:00",
       "encontrados": 0,
       "publicados": 0,
       "nota": "sin candidatos que pasen los filtros"
